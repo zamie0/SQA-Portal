@@ -129,7 +129,7 @@ SQA Copilot is the AI chat assistant under `/help/chat`.
 It requires the following environment variables in `.env.local`:
 
 ```env (Key Aliss ni, jangan habiskan | Guna key sendiri kalau boleh |)
-GEMINI_API_KEY=AIzaSyCL4hG101gHs1MEd6B5bqTGW7Bj8OB57t8
+GEMINI_API_KEY=your_gemini_api_key
 GEMINI_MODEL=gemini-2.5-flash
 ```
 
