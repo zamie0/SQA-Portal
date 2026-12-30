@@ -1,11 +1,4 @@
 {
   "buildCommand": "npm run build",
-  "framework": "vite",
-  "outputDirectory": "dist/client",
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/_shell.html"
-    }
-  ]
+  "framework": "nextjs"
 }

@@ -160,7 +160,8 @@ export function scoreGeneratedTestCaseResult({
   const clearProcedure =
     hasTestCases && testCases.every((testCase) => hasUsefulStringArray(testCase.testProcedure, 1));
   const relevantExpectedResult =
-    hasTestCases && testCases.every((testCase) => hasUsefulStringArray(testCase.expectedResults, 1));
+    hasTestCases &&
+    testCases.every((testCase) => hasUsefulStringArray(testCase.expectedResults, 1));
   const correctPriority = hasTestCases && matchesPriority(testCases, expectedPriority);
   const noUnsupportedFeatures = hasTestCases && !includesUnsupportedFeatures(testCases);
 
